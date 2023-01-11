@@ -8,11 +8,11 @@ MongoDB
 
 ### User
 
-- id
-- name
-- email
+- id: int
+- name: str
+- email: str
 - Books[]
-- Role
+- Role: ENUM
 
 ### Team
 
@@ -24,27 +24,28 @@ MongoDB
 
 ### Author
 
-- id
-- Name
+- id: int
+- FirstName: str
+- LastName: str
 - Bio?
 
 ### Comment
 
-- id
+- id: int
 - User: User
 - Type: CommentType
-- Content
-- Visibility
+- Content: str
+- Visible: bool
 
 ### CommentType
 
-- id
-- type
+- id: int
+- type: str
 
 ### Book
 
-- id
-- Name
+- id: int
+- Title: str
 - Author: Author
 - Cover?
 - FileLink?
